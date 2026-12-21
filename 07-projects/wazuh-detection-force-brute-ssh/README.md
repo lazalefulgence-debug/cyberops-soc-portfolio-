@@ -150,3 +150,18 @@ Ce laboratoire m'a permis de découvrir une démarche d'investigation utilisée 
 J'ai appris à examiner les journaux d'authentification Linux, à identifier des tentatives de connexion échouées et à comprendre comment un SIEM comme Wazuh peut contribuer à la surveillance de la sécurité d'un système.
 
 Ce projet constitue une première étape dans le développement de mes compétences pratiques en cybersécurité et en analyse SOC.
+
+
+## 11. Captures d'écran du laboratoire
+
+### 1. Journaux d'authentification SSH
+![Journaux SSH](captures%20d%E2%80%99%C3%A9cran/01-journal-authentification-ssh.png)
+
+### 2. Analyse des échecs SSH par adresse IP
+![Analyse des échecs SSH](captures%20d%E2%80%99%C3%A9cran/02-analyse-echecs-ssh-par-ip.png)
+
+### 3. Analyse de la création du compte SSHD
+![Création du compte SSHD](captures%20d%E2%80%99%C3%A9cran/03-analyse-creation-compte-sshd.png)
+
+### 4. Supervision des événements dans Wazuh
+![Supervision Wazuh](captures%20d%E2%80%99%C3%A9cran/04-supervision-evenements-wazuh.png)
