@@ -106,6 +106,33 @@ Une connexion réussie après plusieurs échecs peut justifier une investigation
 - Mettre en place des alertes adaptées dans le SIEM.
 - Examiner rapidement les activités inhabituelles.
 
+## 8. Captures d'écran du laboratoire
+
+### 8.1 Journaux d'authentification SSH
+
+Cette capture présente les événements d'authentification SSH enregistrés dans les journaux Linux.
+
+![Journaux d'authentification SSH](screenshots/01-journal-authentification-ssh.png)
+
+### 8.2 Analyse des échecs SSH par adresse IP
+
+Cette capture présente l'identification et le comptage des tentatives de connexion SSH échouées par adresse IP.
+
+![Analyse des échecs SSH](screenshots/02-analyse-echecs-ssh-par-ip.png)
+
+### 8.3 Analyse de la création du compte système sshd
+
+Cette capture présente un événement de création du compte système `sshd` observé dans Wazuh.
+
+![Création du compte sshd](screenshots/03-analyse-creation-compte-sshd.png)
+
+### 8.4 Supervision des événements dans Wazuh
+
+Cette capture présente les événements remontés par l'agent Ubuntu dans l'interface Wazuh.
+
+![Supervision Wazuh](screenshots/04-supervision-evenements-wazuh.png)
+
+
 ## 9. Compétences développées
 
 - Utilisation de Wazuh.
